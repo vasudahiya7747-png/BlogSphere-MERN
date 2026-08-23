@@ -1,0 +1,12 @@
+:root {
+  --ink: #25221f;
+  --cream: #f6f0e5;
+  --orange: #ef6c2f;
+}
+.prose-blog { line-height: 1.85; }
+.prose-blog h2 { font-family: Georgia, serif; font-size: 2rem; margin: 1.8rem 0 .7rem; }
+.prose-blog h3 { font-family: Georgia, serif; font-size: 1.5rem; margin: 1.5rem 0 .5rem; }
+.prose-blog p { margin: 1rem 0; }
+.prose-blog img { border-radius: 1rem; margin: 1.5rem auto; max-height: 520px; object-fit: cover; }
+.prose-blog blockquote { border-left: 4px solid var(--orange); padding-left: 1rem; font-family: Georgia, serif; font-size: 1.2rem; font-style: italic; }
+.prose-blog a { color: var(--orange); text-decoration: underline; }

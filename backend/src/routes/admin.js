@@ -1,0 +1,10 @@
+const router = require("express").Router();
+const c = require("../controllers/adminController");
+const auth = require("../middleware/authMiddleware");
+const admin = require("../middleware/adminMiddleware");
+router.use(auth, admin);
+router.get("/overview", c.overview);
+router.get("/reports", c.reports);
+router.patch("/reports/:id", c.updateReport);
+router.patch("/blogs/:id", c.moderateBlog);
+module.exports = router;
